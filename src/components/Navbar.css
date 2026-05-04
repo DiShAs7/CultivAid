@@ -1,0 +1,98 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 70px;
+  background-color: #1a5c38;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Brand / Logo */
+.navbar-brand a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.brand-icon {
+  font-size: 1.8rem;
+}
+
+.brand-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+/* Nav Links */
+.navbar-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #c8e6c9;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 5px 0;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+.navbar-links a.active {
+  color: #ffffff;
+  border-bottom: 2px solid #f9a825;
+  font-weight: 600;
+}
+
+/* Auth Buttons */
+.navbar-auth {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.btn-login {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  padding: 8px 20px;
+  border: 2px solid #ffffff;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+  background-color: #ffffff;
+  color: #1a5c38;
+}
+
+.btn-signup {
+  text-decoration: none;
+  background-color: #f9a825;
+  color: #1a1a1a;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 25px;
+  border: 2px solid #f9a825;
+  transition: all 0.3s ease;
+}
+
+.btn-signup:hover {
+  background-color: #f57f17;
+  border-color: #f57f17;
+  color: #ffffff;
+}
